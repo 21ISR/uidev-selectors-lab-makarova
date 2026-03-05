@@ -170,7 +170,7 @@ body {
 }
 
 /* Основная кнопка (оранжевая, для призыва к действию) */
-.submit, .primary a git add styles.css{
+.submit, .primary a {
     background-color: #ff9800;
     color: white;
 }
